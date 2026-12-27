@@ -4,6 +4,7 @@
 
 > Aplikasi web sederhana untuk mencatat, memantau, dan menganalisis keuangan pribadi sehari-hari.
 
+🔗 **Live Demo:** https://username.github.io/finly/
 ## 📌 Tentang Proyek
 
 **Finly** adalah web app pelacak keuangan pribadi (personal finance tracker) yang membantu pengguna:
