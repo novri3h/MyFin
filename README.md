@@ -1,2 +1,116 @@
 # Myfin v.1.0 [My Personal Financial]
-Web App Financial Pribadi
+<img width="886" height="475" alt="Screenshot 2026-12-27 235442" src="https://github.com/user-attachments/assets/975b4ff7-165f-47f4-a90d-55d35a6f8870" />
+# Finly — Pelacak Keuangan Pribadi
+
+> Aplikasi web sederhana untuk mencatat, memantau, dan menganalisis keuangan pribadi sehari-hari.
+
+## 📌 Tentang Proyek
+
+**Finly** adalah web app pelacak keuangan pribadi (personal finance tracker) yang membantu pengguna:
+- Mencatat pemasukan dan pengeluaran harian
+- Memantau saldo bulanan secara real-time
+- Menganalisis pola pengeluaran berdasarkan kategori
+- Mengimpor/mengekspor data transaksi
+
+## 🧭 Tampilan Utama (Dashboard)
+
+### 🔝 Header & Aksi Cepat
+| Elemen | Keterangan |
+|---|---|
+| Logo | Ikon "F" + nama aplikasi **Finly** |
+| Subtitle | "Pelacak keuangan pribadi" |
+| Tombol **Impor** | Mengunggah data transaksi dari file eksternal (CSV/JSON) |
+| Tombol **Ekspor** | Mengunduh data transaksi ke file |
+| Tombol **+ Transaksi** | Aksi cepat untuk menambah transaksi baru |
+
+### 📊 Kartu Metrik Keuangan (3 KPI)
+
+| Kartu | Nilai | Keterangan |
+|---|---|---|
+| 💳 **Saldo Bulan Ini** | **Rp 434.000** | ↓ -95% dari bulan lalu |
+| 📈 **Pemasukan** | **Rp 2.500.000** | 1 transaksi |
+| 📉 **Pengeluaran** | **Rp 2.066.000** | 8 transaksi |
+
+> 💡 Warna indikator: hijau untuk pemasukan, merah untuk pengeluaran, abu-abu untuk saldo.
+
+### 📈 Grafik Pengeluaran per Kategori
+
+Grafik batang (bar chart) menampilkan distribusi pengeluaran bulanan berdasarkan kategori:
+
+| Kategori | Estimasi Nilai | Ikon |
+|---|---|---|
+| 🍜 **Makanan** | ~Rp 700.000 | Mangkuk |
+| 🧾 **Tagihan** | ~Rp 500.000 | Dokumen |
+| 🛍️ **Belanja** | ~Rp 350.000 | Tas belanja |
+| 📚 **Pendidikan** | ~Rp 250.000 | Buku |
+| 🎬 **Hiburan** | ~Rp 180.000 | Klapper |
+| 🚗 **Transport** | ~Rp 80.000 | Mobil |
+
+- Filter waktu: **Bulan ini** (dapat diubah)
+- Sumbu Y: Rp 0 – Rp 700rb
+- Warna batang: gradien dari hitam (terbesar) ke abu-abu terang (terkecil)
+
+### ➕ Form Tambah Transaksi
+
+Panel di sebelah kanan untuk input transaksi baru:
+
+| Field | Tipe | Contoh/Default |
+|---|---|---|
+| **Tipe Transaksi** | Toggle | Pengeluaran / Pemasukan |
+| **Deskripsi** | Text input | "Mis: Makan siang" |
+| **Jumlah (Rp)** | Number input | 0 |
+| **Kategori** | Dropdown | 🍜 Makanan (dengan ikon) |
+| **Tanggal** | Date picker | 27-Dec-2026 |
+| **Tombol Simpan** | Submit | "+ Simpan Transaksi" |
+
+## ✨ Fitur Utama
+
+1. **Pencatatan Transaksi** — Tambah pemasukan & pengeluaran dengan kategori
+2. **Dashboard Ringkas** — Lihat saldo, total pemasukan, dan pengeluaran dalam satu layar
+3. **Visualisasi Kategori** — Grafik batang untuk memahami pola pengeluaran
+4. **Perbandingan Bulanan** — Indikator persentase perubahan dari bulan lalu
+5. **Impor/Ekspor Data** — Backup dan restore data transaksi
+6. **Kategori Berikon** — 6 kategori default: Makanan, Tagihan, Belanja, Pendidikan, Hiburan, Transport
+
+## 🎨 Desain UI
+
+- **Tema**: Light mode dengan aksen warna
+  - Hijau (`#10b981`) → Pemasukan
+  - Merah (`#ef4444`) → Pengeluaran
+  - Hitam/Abu-abu → Netral & grafik
+- **Layout**: Grid responsif (3 kolom metrik, 2 kolom konten)
+- **Gaya**: Minimalis, card-based, rounded corners
+- **Tipografi**: Sans-serif modern
+
+## 🛠️ Tech Stack (Disarankan)
+
+- HTML, CSS, JavaScript (atau React/Vue)
+- Chart library: Chart.js / Recharts / ApexCharts
+- Penyimpanan: LocalStorage / IndexedDB / Backend API
+- Format data: JSON / CSV untuk impor-ekspor
+
+## 📁 Struktur Repo (Contoh)
+finly/
+├── index.html
+├── css/
+│ └── style.css
+├── js/
+│ ├── app.js
+│ ├── chart.js
+│ └── storage.js
+├── assets/
+│ └── icons/
+└── README.md
+
+
+## 🚀 Cara Menggunakan
+
+1. Buka aplikasi di browser
+2. Klik **+ Transaksi** untuk mencatat pemasukan/pengeluaran
+3. Isi deskripsi, jumlah, kategori, dan tanggal
+4. Lihat ringkasan otomatis di dashboard
+5. Gunakan **Impor/Ekspor** untuk backup data
+
+## 📄 Lisensi
+
+[MIT License](LICENSE)
