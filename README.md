@@ -1,6 +1,6 @@
 # Myfin v.1.0 [My Personal Financial]
 <img width="886" height="475" alt="Screenshot 2026-12-27 235442" src="https://github.com/user-attachments/assets/975b4ff7-165f-47f4-a90d-55d35a6f8870" />
-# Finly — Pelacak Keuangan Pribadi
+<b>Finly — Pelacak Keuangan Pribadi</b>
 
 > Aplikasi web sederhana untuk mencatat, memantau, dan menganalisis keuangan pribadi sehari-hari.
 
@@ -47,7 +47,7 @@ Grafik batang (bar chart) menampilkan distribusi pengeluaran bulanan berdasarkan
 | 🚗 **Transport** | - | Mobil |
 
 - Filter waktu: **Bulan ini** (dapat diubah)
-- Sumbu Y: Rp 0 – Rp -
+- Sumbu Y: Rp 0 – Rp 0
 - Warna batang: gradien dari hitam (terbesar) ke abu-abu terang (terkecil)
 
 ### ➕ Form Tambah Transaksi
