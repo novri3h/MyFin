@@ -83,7 +83,7 @@ Panel di sebelah kanan untuk input transaksi baru:
 - **Gaya**: Minimalis, card-based, rounded corners
 - **Tipografi**: Sans-serif modern
 
-## 🛠️ Tech Stack (Disarankan)
+## 🛠️ Tech Stack
 
 - HTML, CSS, JavaScript (atau React/Vue)
 - Chart library: Chart.js / Recharts / ApexCharts
