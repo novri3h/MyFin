@@ -90,7 +90,7 @@ Panel di sebelah kanan untuk input transaksi baru:
 - Penyimpanan: LocalStorage / IndexedDB / Backend API
 - Format data: JSON / CSV untuk impor-ekspor
 
-## 📁 Struktur Repo (Contoh)
+## 📁 Struktur Repo
 finly/
 ├── index.html
 ├── css/
