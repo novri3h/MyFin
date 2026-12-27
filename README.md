@@ -27,9 +27,9 @@
 
 | Kartu | Nilai | Keterangan |
 |---|---|---|
-| 💳 **Saldo Bulan Ini** | **Rp 434.000** | ↓ -95% dari bulan lalu |
-| 📈 **Pemasukan** | **Rp 2.500.000** | 1 transaksi |
-| 📉 **Pengeluaran** | **Rp 2.066.000** | 8 transaksi |
+| 💳 **Saldo Bulan Ini** | **-** | - |
+| 📈 **Pemasukan** | **-** | - |
+| 📉 **Pengeluaran** | **-** | - |
 
 > 💡 Warna indikator: hijau untuk pemasukan, merah untuk pengeluaran, abu-abu untuk saldo.
 
@@ -39,15 +39,15 @@ Grafik batang (bar chart) menampilkan distribusi pengeluaran bulanan berdasarkan
 
 | Kategori | Estimasi Nilai | Ikon |
 |---|---|---|
-| 🍜 **Makanan** | ~Rp 700.000 | Mangkuk |
-| 🧾 **Tagihan** | ~Rp 500.000 | Dokumen |
-| 🛍️ **Belanja** | ~Rp 350.000 | Tas belanja |
-| 📚 **Pendidikan** | ~Rp 250.000 | Buku |
-| 🎬 **Hiburan** | ~Rp 180.000 | Klapper |
-| 🚗 **Transport** | ~Rp 80.000 | Mobil |
+| 🍜 **Makanan** | - | Mangkuk |
+| 🧾 **Tagihan** | - | Dokumen |
+| 🛍️ **Belanja** | - | Tas belanja |
+| 📚 **Pendidikan** | - | Buku |
+| 🎬 **Hiburan** | - | Klapper |
+| 🚗 **Transport** | - | Mobil |
 
 - Filter waktu: **Bulan ini** (dapat diubah)
-- Sumbu Y: Rp 0 – Rp 700rb
+- Sumbu Y: Rp 0 – Rp -
 - Warna batang: gradien dari hitam (terbesar) ke abu-abu terang (terkecil)
 
 ### ➕ Form Tambah Transaksi
