@@ -90,20 +90,6 @@ Panel di sebelah kanan untuk input transaksi baru:
 - Penyimpanan: LocalStorage / IndexedDB / Backend API
 - Format data: JSON / CSV untuk impor-ekspor
 
-## 📁 Struktur Repo
-finly/
-├── index.html
-├── css/
-│ └── style.css
-├── js/
-│ ├── app.js
-│ ├── chart.js
-│ └── storage.js
-├── assets/
-│ └── icons/
-└── README.md
-
-
 ## 🚀 Cara Menggunakan
 
 1. Buka aplikasi di browser
